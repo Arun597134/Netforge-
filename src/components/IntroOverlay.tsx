@@ -12,7 +12,7 @@ export const IntroOverlay: React.FC = () => {
       animate={{ opacity: 1 }}
       exit={{ opacity: 0, y: 14 }}
       transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-      className="pointer-events-none fixed inset-0 z-50 flex flex-col justify-between p-5 sm:p-11"
+      className="pointer-events-none fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto p-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:p-11"
     >
       {/* Quiet warm bottom vignette — keeps the matte 3D gallery stage untouched */}
       <div
@@ -41,15 +41,15 @@ export const IntroOverlay: React.FC = () => {
       </motion.div>
 
       {/* Editorial bottom title + actions */}
-      <div className="relative z-10 flex flex-col items-start justify-between gap-7 md:flex-row md:items-end">
+      <div className="relative z-10 flex flex-col items-start justify-between gap-4 md:flex-row md:items-end md:gap-7">
         <div className="max-w-xl">
           <motion.div
             initial={{ opacity: 0, x: -12 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.16, duration: 0.45 }}
-            className="mb-3 flex items-center gap-2.5 font-mono-num text-[10px] uppercase tracking-[0.2em] text-[#C9B896]"
+            className="mb-2 flex items-center gap-2 font-mono-num text-[9.5px] uppercase tracking-[0.18em] text-[#C9B896] sm:mb-3 sm:gap-2.5 sm:text-[10px] sm:tracking-[0.2em]"
           >
-            <span className="h-[1px] w-8 bg-[#C9B896]/60" />
+            <span className="h-[1px] w-6 bg-[#C9B896]/60 sm:w-8" />
             <span>Distributed Systems Studio</span>
           </motion.div>
 
@@ -57,7 +57,7 @@ export const IntroOverlay: React.FC = () => {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="font-display text-4xl font-medium leading-[0.98] tracking-[-0.02em] text-[#ECEAE4] sm:text-7xl"
+            className="font-display text-[34px] font-medium leading-[1.02] tracking-[-0.02em] text-[#ECEAE4] sm:text-7xl sm:leading-[0.98]"
           >
             Architect. Stress.
             <br />
@@ -68,7 +68,7 @@ export const IntroOverlay: React.FC = () => {
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.34, duration: 0.45 }}
-            className="mt-4 max-w-md text-[14px] leading-relaxed text-[#9C9890]"
+            className="mt-2.5 max-w-md text-[12.5px] leading-relaxed text-[#9C9890] sm:mt-4 sm:text-[14px]"
           >
             See what happens behind your computer screen — place real backend
             services, compare PostgreSQL vs MongoDB or Kafka vs RabbitMQ, and stress-test at scale.

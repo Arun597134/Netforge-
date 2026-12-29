@@ -102,7 +102,8 @@ export const TopBar: React.FC<TopBarProps> = ({ onExportPng }) => {
   };
 
   return (
-    <header className="relative z-30 flex h-[54px] shrink-0 items-center justify-between gap-2 border-b border-[#2A2A27] bg-[#161614] px-2.5 sm:gap-4 sm:px-4">
+    <>
+      <header className="relative z-30 flex h-[54px] shrink-0 items-center justify-between gap-2 border-b border-[#2A2A27] bg-[#161614] px-2.5 sm:gap-4 sm:px-4">
       {/* Left: Brand + Scenario */}
       <div data-tour="topbar-left" className="flex min-w-0 items-center gap-2 sm:gap-3.5">
         <div className="flex shrink-0 items-center gap-1.5 font-display text-[11.5px] font-semibold tracking-[0.16em] text-[#ECEAE4] sm:gap-2 sm:text-[13px] sm:tracking-[0.2em]">
@@ -623,6 +624,49 @@ export const TopBar: React.FC<TopBarProps> = ({ onExportPng }) => {
           )}
         </div>
       </div>
-    </header>
+      </header>
+
+      {/* Compact Mobile/Tablet Live Telemetry Strip (< lg) */}
+      <div className="z-20 flex shrink-0 items-center justify-between gap-2 border-b border-[#242421] bg-[#141412] px-3 py-1.5 font-mono-num text-[10px] lg:hidden">
+        <div className="flex items-center gap-1.5">
+          <span
+            className={`h-1.5 w-1.5 rounded-full ${
+              running && replayIndex === null ? 'animate-pulse bg-[#6BA38A]' : 'bg-[#C98C47]'
+            }`}
+          />
+          <span className="font-medium text-[#ECEAE4]">{fmtCompact(sys?.incomingRps ?? 0)}</span>
+          <span className="text-[#78756E]">RPS</span>
+        </div>
+        <div className="flex items-center gap-1">
+          <span className="text-[#78756E]">P99</span>
+          <span
+            className="font-medium"
+            style={{
+              color: p99 > scenario.targetP99Ms ? '#DF643F' : p99 > 140 ? '#C98C47' : '#ECEAE4',
+            }}
+          >
+            {Math.round(p99)}ms
+          </span>
+        </div>
+        <div className="flex items-center gap-1">
+          <span
+            className="font-medium"
+            style={{ color: errPct > scenario.targetErrorPct ? '#DF643F' : '#6BA38A' }}
+          >
+            {okPct.toFixed(errPct < 1 ? 2 : 1)}%
+          </span>
+          <span className="text-[#78756E]">OK</span>
+        </div>
+        <div className="flex items-center gap-1">
+          <span
+            className="font-medium"
+            style={{ color: overBudget ? '#DF643F' : '#C9B896' }}
+          >
+            ${Math.round(cost).toLocaleString()}
+          </span>
+          <span className="text-[#78756E]">/mo</span>
+        </div>
+      </div>
+    </>
   );
 };

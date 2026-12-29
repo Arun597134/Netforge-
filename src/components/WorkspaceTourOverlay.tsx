@@ -192,34 +192,51 @@ export const WorkspaceTourOverlay: React.FC = () => {
       left: '50%',
       transform: 'translate(-50%, -50%)',
       width: cardWidth,
+      maxHeight: 'calc(100dvh - 24px)',
+      overflowY: 'auto',
     };
   } else {
     const spaceBelow = viewport.h - (targetRect.top + targetRect.height);
     const spaceAbove = targetRect.top;
     const spaceLeft = targetRect.left;
 
-    let top = targetRect.top + targetRect.height + 14;
-    let left = targetRect.left;
-
     if (step.id === 'right-panel' && spaceLeft > cardWidth + 24) {
-      top = Math.max(70, Math.min(targetRect.top + 16, viewport.h - cardHeightEstimate - 24));
-      left = targetRect.left - cardWidth - 16;
+      cardStyle = {
+        top: Math.max(70, Math.min(targetRect.top + 16, viewport.h - cardHeightEstimate - 24)),
+        left: targetRect.left - cardWidth - 16,
+        width: cardWidth,
+      };
     } else if (viewport.w < 640) {
-      // On mobile screens, place cleanly at bottom or top away from the spotlight
+      // On mobile screens, pin cleanly to bottom or top opposite the spotlight
       const inUpperHalf = targetRect.top + targetRect.height / 2 < viewport.h / 2;
-      top = inUpperHalf
-        ? Math.min(viewport.h - cardHeightEstimate - 12, Math.max(targetRect.top + targetRect.height + 12, 12))
-        : Math.max(12, targetRect.top - cardHeightEstimate - 12);
-      left = (viewport.w - cardWidth) / 2;
+      cardStyle = inUpperHalf
+        ? {
+            bottom: 12,
+            left: (viewport.w - cardWidth) / 2,
+            width: cardWidth,
+            maxHeight: 'calc(100dvh - 24px)',
+            overflowY: 'auto',
+          }
+        : {
+            top: 12,
+            left: (viewport.w - cardWidth) / 2,
+            width: cardWidth,
+            maxHeight: 'calc(100dvh - 24px)',
+            overflowY: 'auto',
+          };
     } else if (spaceBelow < cardHeightEstimate && spaceAbove > cardHeightEstimate) {
-      top = Math.max(16, targetRect.top - cardHeightEstimate - 14);
-      left = Math.min(Math.max(16, targetRect.left + targetRect.width / 2 - cardWidth / 2), viewport.w - cardWidth - 16);
+      cardStyle = {
+        top: Math.max(16, targetRect.top - cardHeightEstimate - 14),
+        left: Math.min(Math.max(16, targetRect.left + targetRect.width / 2 - cardWidth / 2), viewport.w - cardWidth - 16),
+        width: cardWidth,
+      };
     } else {
-      top = Math.min(Math.max(16, targetRect.top + targetRect.height + 14), viewport.h - cardHeightEstimate - 16);
-      left = Math.min(Math.max(16, targetRect.left + targetRect.width / 2 - cardWidth / 2), viewport.w - cardWidth - 16);
+      cardStyle = {
+        top: Math.min(Math.max(16, targetRect.top + targetRect.height + 14), viewport.h - cardHeightEstimate - 16),
+        left: Math.min(Math.max(16, targetRect.left + targetRect.width / 2 - cardWidth / 2), viewport.w - cardWidth - 16),
+        width: cardWidth,
+      };
     }
-
-    cardStyle = { top, left, width: cardWidth };
   }
 
   const isLast = stepIdx === TOUR_STEPS.length - 1;

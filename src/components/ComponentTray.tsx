@@ -100,7 +100,7 @@ export const ComponentTray: React.FC = () => {
       exit={{ y: 80, opacity: 0 }}
       transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
       data-tour="component-tray"
-      className="pointer-events-none absolute bottom-2.5 left-2 right-2 z-20 flex flex-col items-center gap-2 sm:bottom-3.5 sm:left-4 sm:right-4"
+      className="pointer-events-none absolute bottom-2 left-2 right-2 z-20 flex flex-col items-center gap-1.5 pb-[env(safe-area-inset-bottom)] sm:bottom-3.5 sm:left-4 sm:right-4 sm:gap-2"
     >
       {/* Ultra-minimal editorial replay scrubber */}
       <div className="glass-panel pointer-events-auto flex h-7 w-full max-w-[760px] items-center gap-3 rounded-[5px] px-3">

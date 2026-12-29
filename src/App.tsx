@@ -63,7 +63,7 @@ function NetForgeWorkspace() {
   };
 
   return (
-    <div className="relative flex h-screen w-screen flex-col overflow-hidden bg-[#131312]">
+    <div className="relative flex h-[100dvh] w-screen flex-col overflow-hidden bg-[#131312]">
       {!showIntro && <TopBar onExportPng={handleExportPng} />}
 
       <main className="relative flex-1 overflow-hidden">
