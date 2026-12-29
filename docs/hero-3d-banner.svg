@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="NetForge 3D Distributed Systems Studio Hero">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131312"/>
+      <stop offset="60%" stop-color="#181816"/>
+      <stop offset="100%" stop-color="#111110"/>
+    </linearGradient>
+    <linearGradient id="isoTopSage" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7BB59B"/>
+      <stop offset="100%" stop-color="#538770"/>
+    </linearGradient>
+    <linearGradient id="isoTopSand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D9C9A8"/>
+      <stop offset="100%" stop-color="#A89672"/>
+    </linearGradient>
+    <linearGradient id="isoTopTerra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EB7A57"/>
+      <stop offset="100%" stop-color="#BD4B28"/>
+    </linearGradient>
+    <radialGradient id="stageGlow" cx="72%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#C9B896" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#6BA38A" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#131312" stop-opacity="0"/>
+    </radialGradient>
+    <path id="link1" d="M 675 186 L 780 132" />
+    <path id="link2" d="M 780 132 L 905 186" />
+    <path id="link3" d="M 905 186 L 1030 132" />
+    <path id="link4" d="M 905 186 L 1020 245" />
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="360" rx="14" fill="url(#bgGrad)" stroke="#2A2A27" stroke-width="1.5"/>
+  <rect width="1200" height="360" rx="14" fill="url(#stageGlow)"/>
+
+  <!-- Subtle Perspective Grid -->
+  <g stroke="#262521" stroke-width="1" opacity="0.6">
+    <line x1="600" y1="260" x2="1140" y2="260"/>
+    <line x1="640" y1="295" x2="1160" y2="295"/>
+    <line x1="680" y1="330" x2="1180" y2="330"/>
+    <line x1="720" y1="90" x2="620" y2="350"/>
+    <line x1="860" y1="90" x2="800" y2="350"/>
+    <line x1="1000" y1="90" x2="980" y2="350"/>
+    <line x1="1120" y1="90" x2="1150" y2="350"/>
+  </g>
+
+  <!-- Left Editorial Typography -->
+  <g transform="translate(64, 78)">
+    <rect x="0" y="0" width="8" height="8" rx="1.5" fill="#DF643F"/>
+    <text x="18" y="8" fill="#ECEAE4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="4">NETFORGE</text>
+
+    <line x1="0" y1="34" x2="36" y2="34" stroke="#C9B896" stroke-width="1.5" opacity="0.7"/>
+    <text x="48" y="38" fill="#C9B896" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2.5">3D DISTRIBUTED SYSTEMS STUDIO · 20 HZ</text>
+
+    <text x="0" y="96" fill="#ECEAE4" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="46" font-weight="600" letter-spacing="-1">Architect. Stress.</text>
+    <text x="0" y="148" fill="#C9B896" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="46" font-weight="600" letter-spacing="-1">Understand.</text>
+
+    <text x="0" y="188" fill="#9C9890" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14.5">
+      Interactive 3D backend simulator, live chaos lab, URL stack analyzer &amp; 2D diagrammer.
+    </text>
+
+    <!-- Live Status Pill -->
+    <g transform="translate(0, 214)">
+      <rect x="0" y="0" width="212" height="28" rx="5" fill="#1B1B18" stroke="#2F2E2A"/>
+      <circle cx="16" cy="14" r="4" fill="#6BA38A">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="28" y="18" fill="#D5D1C8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">THREE.JS + WEB WORKER</text>
+    </g>
+  </g>
+
+  <!-- Right: Animated 3D Isometric Backend Cluster -->
+  <!-- Connecting 3D Data Paths -->
+  <g fill="none" stroke-width="2.2" stroke-linecap="round">
+    <use href="#link1" stroke="#6BA38A" stroke-opacity="0.55"/>
+    <use href="#link2" stroke="#C9B896" stroke-opacity="0.55"/>
+    <use href="#link3" stroke="#6BA38A" stroke-opacity="0.55"/>
+    <use href="#link4" stroke="#DF643F" stroke-opacity="0.6" stroke-dasharray="5 5"/>
+  </g>
+
+  <!-- Animated Data Packets -->
+  <circle r="4.5" fill="#6BA38A">
+    <animateMotion dur="1.5s" repeatCount="indefinite">
+      <mpath href="#link1"/>
+    </animateMotion>
+  </circle>
+  <circle r="4.5" fill="#C9B896">
+    <animateMotion dur="1.7s" begin="0.3s" repeatCount="indefinite">
+      <mpath href="#link2"/>
+    </animateMotion>
+  </circle>
+  <circle r="4.5" fill="#6BA38A">
+    <animateMotion dur="1.4s" begin="0.6s" repeatCount="indefinite">
+      <mpath href="#link3"/>
+    </animateMotion>
+  </circle>
+  <circle r="4.5" fill="#DF643F">
+    <animateMotion dur="1.9s" begin="0.2s" repeatCount="indefinite">
+      <mpath href="#link4"/>
+    </animateMotion>
+  </circle>
+
+  <!-- Iso Cube 1: Users / Edge -->
+  <g transform="translate(675, 186)">
+    <animateTransform attributeName="transform" type="translate" values="675 186; 675 180; 675 186" dur="3.4s" repeatCount="indefinite"/>
+    <polygon points="0,-24 38,-6 0,12 -38,-6" fill="url(#isoTopSage)"/>
+    <polygon points="-38,-6 0,12 0,40 -38,22" fill="#3B6352"/>
+    <polygon points="0,12 38,-6 38,22 0,40" fill="#4E826B"/>
+    <text x="0" y="58" text-anchor="middle" fill="#ECEAE4" font-family="ui-monospace, monospace" font-size="10.5">EDGE / CDN</text>
+  </g>
+
+  <!-- Iso Cube 2: Load Balancer -->
+  <g transform="translate(780, 132)">
+    <animateTransform attributeName="transform" type="translate" values="780 132; 780 125; 780 132" dur="3.8s" repeatCount="indefinite"/>
+    <polygon points="0,-24 38,-6 0,12 -38,-6" fill="url(#isoTopSand)"/>
+    <polygon points="-38,-6 0,12 0,40 -38,22" fill="#7D6F53"/>
+    <polygon points="0,12 38,-6 38,22 0,40" fill="#9E8D6B"/>
+    <text x="0" y="58" text-anchor="middle" fill="#ECEAE4" font-family="ui-monospace, monospace" font-size="10.5">BALANCER</text>
+  </g>
+
+  <!-- Iso Cube 3: API Cluster -->
+  <g transform="translate(905, 186)">
+    <animateTransform attributeName="transform" type="translate" values="905 186; 905 178; 905 186" dur="3.1s" repeatCount="indefinite"/>
+    <polygon points="0,-28 42,-8 0,12 -42,-8" fill="url(#isoTopSage)"/>
+    <polygon points="-42,-8 0,12 0,44 -42,24" fill="#365B4B"/>
+    <polygon points="0,12 42,-8 42,24 0,44" fill="#4C7D67"/>
+    <text x="0" y="62" text-anchor="middle" fill="#ECEAE4" font-family="ui-monospace, monospace" font-size="10.5">API CLUSTER</text>
+  </g>
+
+  <!-- Iso Cube 4: Redis Cache -->
+  <g transform="translate(1030, 132)">
+    <animateTransform attributeName="transform" type="translate" values="1030 132; 1030 126; 1030 132" dur="3.6s" repeatCount="indefinite"/>
+    <polygon points="0,-22 34,-6 0,10 -34,-6" fill="url(#isoTopSand)"/>
+    <polygon points="-34,-6 0,10 0,34 -34,18" fill="#7A6D51"/>
+    <polygon points="0,10 34,-6 34,18 0,34" fill="#9B8A68"/>
+    <text x="0" y="52" text-anchor="middle" fill="#ECEAE4" font-family="ui-monospace, monospace" font-size="10.5">REDIS CACHE</text>
+  </g>
+
+  <!-- Iso Cube 5: Primary DB / Chaos Target -->
+  <g transform="translate(1020, 245)">
+    <animateTransform attributeName="transform" type="translate" values="1020 245; 1020 239; 1020 245" dur="2.9s" repeatCount="indefinite"/>
+    <polygon points="0,-24 38,-6 0,12 -38,-6" fill="url(#isoTopTerra)"/>
+    <polygon points="-38,-6 0,12 0,40 -38,22" fill="#8C361B"/>
+    <polygon points="0,12 38,-6 38,22 0,40" fill="#B84A27"/>
+    <text x="0" y="58" text-anchor="middle" fill="#ECEAE4" font-family="ui-monospace, monospace" font-size="10.5">PRIMARY DB</text>
+  </g>
+</svg>

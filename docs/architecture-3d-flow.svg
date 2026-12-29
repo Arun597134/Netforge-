@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="NetForge Live 3D Simulation Pipeline">
+  <defs>
+    <path id="p1" d="M 140 120 C 185 88, 225 88, 270 120"/>
+    <path id="p2" d="M 350 120 C 395 88, 435 88, 480 120"/>
+    <path id="p3" d="M 560 120 C 605 88, 645 88, 690 120"/>
+    <path id="p4" d="M 770 120 C 815 88, 855 88, 900 120"/>
+    <path id="p5" d="M 980 120 C 1025 88, 1065 88, 1110 120"/>
+  </defs>
+
+  <rect width="1200" height="240" rx="12" fill="#141412" stroke="#2A2A27" stroke-width="1.5"/>
+
+  <text x="32" y="34" fill="#C9B896" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2">LIVE PACKET PIPELINE · 18 COMPONENTS · CHAOS &amp; FAILOVER</text>
+
+  <!-- Curves -->
+  <g fill="none" stroke-width="2">
+    <use href="#p1" stroke="#6BA38A" stroke-opacity="0.6"/>
+    <use href="#p2" stroke="#6BA38A" stroke-opacity="0.6"/>
+    <use href="#p3" stroke="#C9B896" stroke-opacity="0.6"/>
+    <use href="#p4" stroke="#6BA38A" stroke-opacity="0.6"/>
+    <use href="#p5" stroke="#DF643F" stroke-opacity="0.65" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Flowing Pulses -->
+  <circle r="4.5" fill="#6BA38A"><animateMotion dur="1.3s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+  <circle r="4.5" fill="#6BA38A"><animateMotion dur="1.3s" begin="0.25s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+  <circle r="4.5" fill="#C9B896"><animateMotion dur="1.3s" begin="0.5s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+  <circle r="4.5" fill="#6BA38A"><animateMotion dur="1.3s" begin="0.75s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+  <circle r="4.5" fill="#DF643F"><animateMotion dur="1.5s" begin="0.1s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion></circle>
+
+  <!-- Isometric Nodes -->
+  <g transform="translate(100, 120)">
+    <polygon points="0,-20 34,-4 0,12 -34,-4" fill="#6BA38A"/>
+    <polygon points="-34,-4 0,12 0,34 -34,18" fill="#3B6352"/>
+    <polygon points="0,12 34,-4 34,18 0,34" fill="#4E826B"/>
+    <text x="0" y="54" text-anchor="middle" fill="#ECEAE4" font-family="ui-monospace, monospace" font-size="11">USERS</text>
+    <text x="0" y="70" text-anchor="middle" fill="#8A877F" font-family="ui-monospace, monospace" font-size="9.5">US / EU / IN</text>
+  </g>
+
+  <g transform="translate(310, 120)">
+    <polygon points="0,-20 34,-4 0,12 -34,-4" fill="#6BA38A"/>
+    <polygon points="-34,-4 0,12 0,34 -34,18" fill="#3B6352"/>
+    <polygon points="0,12 34,-4 34,18 0,34" fill="#4E826B"/>
+    <text x="0" y="54" text-anchor="middle" fill="#ECEAE4" font-family="ui-monospace, monospace" font-size="11">CDN + WAF</text>
+    <text x="0" y="70" text-anchor="middle" fill="#8A877F" font-family="ui-monospace, monospace" font-size="9.5">Edge Shield</text>
+  </g>
+
+  <g transform="translate(520, 120)">
+    <polygon points="0,-20 34,-4 0,12 -34,-4" fill="#C9B896"/>
+    <polygon points="-34,-4 0,12 0,34 -34,18" fill="#7A6D51"/>
+    <polygon points="0,12 34,-4 34,18 0,34" fill="#9B8A68"/>
+    <text x="0" y="54" text-anchor="middle" fill="#ECEAE4" font-family="ui-monospace, monospace" font-size="11">BALANCER</text>
+    <text x="0" y="70" text-anchor="middle" fill="#8A877F" font-family="ui-monospace, monospace" font-size="9.5">NGINX / Envoy</text>
+  </g>
+
+  <g transform="translate(730, 120)">
+    <polygon points="0,-20 34,-4 0,12 -34,-4" fill="#6BA38A"/>
+    <polygon points="-34,-4 0,12 0,34 -34,18" fill="#3B6352"/>
+    <polygon points="0,12 34,-4 34,18 0,34" fill="#4E826B"/>
+    <text x="0" y="54" text-anchor="middle" fill="#ECEAE4" font-family="ui-monospace, monospace" font-size="11">API + QUEUE</text>
+    <text x="0" y="70" text-anchor="middle" fill="#8A877F" font-family="ui-monospace, monospace" font-size="9.5">Go / Kafka</text>
+  </g>
+
+  <g transform="translate(940, 120)">
+    <polygon points="0,-20 34,-4 0,12 -34,-4" fill="#C9B896"/>
+    <polygon points="-34,-4 0,12 0,34 -34,18" fill="#7A6D51"/>
+    <polygon points="0,12 34,-4 34,18 0,34" fill="#9B8A68"/>
+    <text x="0" y="54" text-anchor="middle" fill="#ECEAE4" font-family="ui-monospace, monospace" font-size="11">REDIS + DB</text>
+    <text x="0" y="70" text-anchor="middle" fill="#8A877F" font-family="ui-monospace, monospace" font-size="9.5">Postgres / Mongo</text>
+  </g>
+
+  <g transform="translate(1130, 120)">
+    <polygon points="0,-20 34,-4 0,12 -34,-4" fill="#DF643F"/>
+    <polygon points="-34,-4 0,12 0,34 -34,18" fill="#8C361B"/>
+    <polygon points="0,12 34,-4 34,18 0,34" fill="#B84A27"/>
+    <text x="0" y="54" text-anchor="middle" fill="#ECEAE4" font-family="ui-monospace, monospace" font-size="11">REPLICA</text>
+    <text x="0" y="70" text-anchor="middle" fill="#8A877F" font-family="ui-monospace, monospace" font-size="9.5">Auto-Failover</text>
+  </g>
+</svg>
